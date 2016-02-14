@@ -4,7 +4,7 @@ What if you could build a company, a pure virtual company, that helped build oth
 
 In today’s startup world we have extensive AWS services to help enable technical solutions. We have AngelList to help with fund raising and fill roles. We have GitHub, Bitbucket, Medium, Mattermark, MongoDB, Google Docs and a vast array of empowering companies and products that can help build a startup. 
 
-What’s missing? VCs are still very geo focused. SV/SF still weighs heavily when it comes to building the most successful startup but there are limits to this. While a thousand cities can flourish to some extent, there are orders of magnitude more smart people out there who can’t find their niche. There is huge potential in perfecting a virtual solution with decentralized teams. 
+What’s missing? VCs are still very geo focused. SV/SF still weighs heavily when it comes to building the most successful startups but there are limits to this. While a thousand cities can flourish to some extent, there are orders of magnitude more smart people out there who can’t find their niche. There is huge potential in perfecting a virtual solution with decentralized teams. 
 
 How do you manage a virtual team? Painfully. Maybe you don’t. Enable and motivate. Self organizing. Give and record credit. Create todo lists, forums and wikis with public, private and group access. What else? I don’t have the complete answer yet. We never totally will. 
 

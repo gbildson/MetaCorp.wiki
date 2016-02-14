@@ -9,3 +9,5 @@ What’s missing? VCs are still very geo focused. SV/SF still weighs heavily whe
 How do you manage a virtual team? Painfully. Maybe you don’t. Enable and motivate. Self organizing. Give and record credit. Create todo lists, forums and wikis with public, private and group access. What else? I don’t have the complete answer yet. We never totally will. 
 
 If you are going to build something and dedicate your precious time, it should be something meaningful and systemically important. I can’t think of a bigger idea.
+
+[On Medium](blabla)

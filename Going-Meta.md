@@ -10,4 +10,6 @@ How do you manage a virtual team? Painfully. Maybe you don’t. Enable and motiv
 
 If you are going to build something and dedicate your precious time, it should be something meaningful and systemically important. I can’t think of a bigger idea.
 
-[On Medium](blabla)
+How would one start? You need to build community and bootstrap. Build the tools needed to build the tools. You could co-opt existing tools but likely would deploy your own asap to ensure . Something like reddit + wiki.
+
+[On Medium](https://medium.com/@gbildson/going-meta-bb1e8de07c5b#.f2na7yfyn)
